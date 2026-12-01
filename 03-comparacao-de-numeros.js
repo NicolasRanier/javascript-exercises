@@ -22,3 +22,4 @@ if (numero > 10) {
 }
 
 // Resultado esperado: Número é menor que 10
+
